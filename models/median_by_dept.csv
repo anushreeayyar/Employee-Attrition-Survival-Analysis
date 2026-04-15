@@ -1,0 +1,16 @@
+department,median_survival_months,n_employees,event_rate_pct
+Customer Success,33.0,966,92.4
+HR,33.0,1017,94.1
+R&D,34.0,996,93.1
+Finance,35.0,1000,91.7
+Legal,35.0,1012,92.7
+Product,35.0,1000,92.7
+Data Science,36.0,995,92.4
+Engineering,36.0,1000,92.1
+IT,36.0,1038,92.1
+Marketing,36.0,992,92.1
+Sales,36.0,1007,93.7
+Supply Chain,36.0,1001,92.5
+Operations,37.0,966,92.7
+Strategy,37.0,976,93.1
+Compliance,39.0,1034,92.6
